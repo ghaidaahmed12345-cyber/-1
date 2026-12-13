@@ -1,0 +1,628 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#0a2f24" />
+  <title>يا مال العز | مبادرة مدرسية للوفاء لحماة الوطن</title>
+  <meta name="description" content="مبادرة «يا مال العز» المدرسية: كلمة شكر لحماة الوطن وأسرهم والمتقاعدين وذوي الشهداء. شاركي في لوحة العز التفاعلية، واختبري معلوماتك الوطنية، وتصفحي معرض الوفاء." />
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="ar_SA" />
+  <meta property="og:title" content="يا مال العز | مبادرة مدرسية للوفاء لحماة الوطن" />
+  <meta property="og:description" content="اكتبي كلمة شكر لحماة الوطن وأسرهم، بصمتك تضيء خريطة المملكة." />
+  <meta name="twitter:card" content="summary" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230a2f24'/%3E%3Cpath d='M32 12l4.6 9.4L47 23l-7.5 7.3L41.3 41 32 36.1 22.7 41l1.8-10.7L17 23l10.4-1.6z' fill='%23d4af37'/%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Tajawal:wght@300;400;500;700;800&family=Aref+Ruqaa:wght@400;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/style.css" />
+  <script>document.documentElement.classList.add('js');</script>
+</head>
+<body>
+  <div class="page-texture" aria-hidden="true"></div>
+
+  <!-- ============ شريط التنقل ============ -->
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <a class="brand" href="#home" aria-label="يا مال العز — الصفحة الرئيسية">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 64 64" fill="none">
+            <circle cx="32" cy="32" r="29" stroke="currentColor" stroke-width="1.4" opacity=".55"/>
+            <path d="M20 44c5-9 9-15 12-22" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/>
+            <path d="M32 41c-8-3-12-8-13-14 7 0 12 4 13 9" fill="currentColor" opacity=".9"/>
+            <path d="M32 38c8-3 12-9 13-15-7 0-12 4-13 10" fill="currentColor" opacity=".75"/>
+            <path d="M32 32c-3-6-2-11 2-15 3 5 3 10-1 15" fill="currentColor"/>
+            <path d="M11 49l6-6M53 49l-6-6" stroke="currentColor" stroke-width="2" stroke-linecap="round" opacity=".8"/>
+          </svg>
+        </span>
+        <span class="brand-text">
+          <strong>يا مال العز</strong>
+          <small>مبادرة مدرسية للوفاء</small>
+        </span>
+      </a>
+
+      <nav class="main-nav" id="mainNav" aria-label="التنقل الرئيسي">
+        <a href="#home" class="nav-link active">الرئيسية</a>
+        <a href="#board" class="nav-link">لوحة العز</a>
+        <a href="#quiz" class="nav-link">الاختبار الوطني</a>
+        <a href="#participate" class="nav-link">شاركي</a>
+        <a href="#gallery" class="nav-link">معرض الوفاء</a>
+      </nav>
+
+      <div class="header-actions">
+        <button class="icon-btn" id="soundToggle" aria-pressed="false" aria-label="تشغيل صوت المبادرة" title="تشغيل صوت المبادرة">
+          <svg class="icon icon-sound-off" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M11 5 6 9H3v6h3l5 4V5Z"/><path d="m16 9 5 6M21 9l-5 6"/>
+          </svg>
+          <svg class="icon icon-sound-on hidden" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M11 5 6 9H3v6h3l5 4V5Z"/><path d="M15.5 8.5a5 5 0 0 1 0 7M18.5 5.5a9 9 0 0 1 0 13"/>
+          </svg>
+        </button>
+        <a class="icon-btn" href="admin.html" aria-label="لوحة المعلمة" title="لوحة المعلمة">
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+            <rect x="4" y="10" width="16" height="10" rx="2.5"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/><circle cx="12" cy="15" r="1.4"/>
+          </svg>
+        </a>
+        <button class="icon-btn menu-btn" id="menuBtn" aria-label="قائمة التنقل" aria-expanded="false">
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round">
+            <path d="M4 7h16M4 12h16M4 17h16"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- ============ الرئيسية ============ -->
+    <section class="hero" id="home">
+      <div class="hero-glow hero-glow-1" aria-hidden="true"></div>
+      <div class="hero-glow hero-glow-2" aria-hidden="true"></div>
+      <div class="hero-lines" aria-hidden="true"></div>
+
+      <div class="container hero-inner">
+        <div class="hero-emblem reveal" aria-hidden="true">
+          <svg viewBox="0 0 260 260" fill="none">
+            <defs>
+              <linearGradient id="heroGold" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0" stop-color="#f8e7ae"/><stop offset=".45" stop-color="#d4af37"/><stop offset="1" stop-color="#9c7a1b"/>
+              </linearGradient>
+              <filter id="softGlow" x="-40%" y="-40%" width="180%" height="180%">
+                <feGaussianBlur stdDeviation="6" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+              </filter>
+            </defs>
+            <circle cx="130" cy="130" r="118" stroke="url(#heroGold)" stroke-width="1.6" opacity=".85"/>
+            <circle cx="130" cy="130" r="108" stroke="url(#heroGold)" stroke-width=".8" stroke-dasharray="1 7" opacity=".75"/>
+            <circle cx="130" cy="130" r="97" stroke="url(#heroGold)" stroke-width=".6" opacity=".3"/>
+            <g filter="url(#softGlow)">
+              <g stroke="url(#heroGold)" stroke-width="4.2" stroke-linecap="round">
+                <path d="M74 190c20-18 38-39 62-70"/>
+                <path d="M186 190c-20-18-38-39-62-70"/>
+                <path d="M60 196l16-8M200 196l-16-8"/>
+              </g>
+              <path d="M130 192c0-26 0-48 1-70" stroke="url(#heroGold)" stroke-width="4.6" stroke-linecap="round"/>
+              <path d="M131 124c-15-4-24-14-26-28 13 0 23 7 26 17" fill="url(#heroGold)"/>
+              <path d="M131 124c15-4 24-14 26-28-13 0-23 7-26 17" fill="url(#heroGold)" opacity=".85"/>
+              <path d="M131 112c-10-6-15-15-13-25 9 3 15 10 15 19" fill="url(#heroGold)" opacity=".8"/>
+              <path d="M131 112c10-6 15-15 13-25-9 3-15 10-15 19" fill="url(#heroGold)" opacity=".65"/>
+              <path d="M131 104c-5-8-4-16 2-22 5 7 5 15-2 22" fill="url(#heroGold)"/>
+              <circle cx="130" cy="101" r="3.2" fill="#f8e7ae"/>
+            </g>
+            <g fill="url(#heroGold)" opacity=".8">
+              <circle cx="130" cy="20" r="2.4"/><circle cx="130" cy="240" r="2.4"/>
+              <circle cx="20" cy="130" r="2.4"/><circle cx="240" cy="130" r="2.4"/>
+            </g>
+          </svg>
+        </div>
+
+        <p class="hero-kicker reveal">مبادرة مدرسية وطنية</p>
+        <h1 class="hero-title reveal">يا مال العز</h1>
+        <p class="hero-subtitle reveal">
+          اكتبي كلمة شكر لحماة الوطن وأسرهم،
+          <span class="gold-text">بصمتك تضيء خريطة المملكة</span>
+        </p>
+
+        <div class="hero-actions reveal">
+          <a href="#participate" class="btn btn-gold btn-lg">
+            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M12 20s-7-4.4-7-9.5A4.5 4.5 0 0 1 12 7a4.5 4.5 0 0 1 7 3.5C19 15.6 12 20 12 20Z"/></svg>
+            شاركي في لوحة العز
+          </a>
+          <a href="#board" class="btn btn-outline btn-lg">شاهدي الخريطة</a>
+        </div>
+
+        <div class="school-strip reveal" id="schoolStrip">
+          <div class="school-item">
+            <span class="school-label">المدرسة</span>
+            <strong id="schoolName">—</strong>
+          </div>
+          <span class="school-sep" aria-hidden="true"></span>
+          <div class="school-item">
+            <span class="school-label">المعلمة</span>
+            <strong id="teacherName">—</strong>
+          </div>
+          <span class="school-sep" aria-hidden="true"></span>
+          <div class="school-item">
+            <span class="school-label">مديرة المدرسة</span>
+            <strong id="principalName">—</strong>
+          </div>
+        </div>
+      </div>
+
+      <a href="#board" class="scroll-cue" aria-label="انتقلي إلى لوحة العز">
+        <span></span>
+      </a>
+    </section>
+
+    <!-- ============ لوحة العز ============ -->
+    <section class="section board-section" id="board">
+      <div class="container">
+        <header class="section-head reveal">
+          <span class="section-eyebrow">بصمة كل مشاركة</span>
+          <h2 class="section-title">لوحة العز</h2>
+          <p class="section-sub">كل مشاركة جديدة تُضيء جزءًا من خريطة المملكة، لتكتمل اللوحة بعزِّ الوطن وأبنائه.</p>
+        </header>
+
+        <div class="board-grid">
+          <div class="map-card reveal">
+            <div class="map-toolbar">
+              <div class="map-hint">
+                <span class="live-dot" aria-hidden="true"></span>
+                خريطة تفاعلية — اختاري منطقة لمعرفة اسمها
+              </div>
+              <div class="map-tools">
+                <button class="chip-btn" id="downloadMap" type="button">
+                  <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v11m0 0 4-4m-4 4-4-4"/><path d="M4 19h16"/></svg>
+                  تحميل الصورة
+                </button>
+                <button class="chip-btn" id="expandMap" type="button">
+                  <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg>
+                  تكبير
+                </button>
+              </div>
+            </div>
+
+            <div class="map-wrap" id="mapWrap">
+              <svg id="saudiMap" viewBox="0 0 720 560" role="img" aria-label="خريطة المملكة العربية السعودية التفاعلية">
+                <defs>
+                  <path id="saudiOutline" d="M108 92 C150 78 195 66 248 59 L330 54 L398 62 L438 82 L455 108 L448 124 L462 140 L486 162 L505 192 L520 228 L536 268 L548 300 L566 322 L584 352 L606 378 L616 402 L606 418 L580 430 L556 452 L528 472 L498 492 L462 505 L430 507 L398 494 L368 486 L342 470 L318 452 L296 432 L276 412 L262 390 L246 368 L232 342 L218 316 L206 288 L192 258 L176 224 L158 188 L140 154 L122 120 Z"/>
+                  <clipPath id="saClip"><use href="#saudiOutline"/></clipPath>
+                  <linearGradient id="seaFade" x1="0" y1="0" x2="0" y2="1">
+                    <stop offset="0" stop-color="#0a2f24"/><stop offset="1" stop-color="#08241c"/>
+                  </linearGradient>
+                  <pattern id="mapDots" width="26" height="26" patternUnits="userSpaceOnUse">
+                    <circle cx="2" cy="2" r="1" fill="#d4af37" opacity=".13"/>
+                  </pattern>
+                  <filter id="mapGlow" x="-20%" y="-20%" width="140%" height="140%">
+                    <feGaussianBlur stdDeviation="7" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+                  </filter>
+                </defs>
+
+                <rect x="0" y="0" width="720" height="560" fill="url(#seaFade)"/>
+                <rect x="0" y="0" width="720" height="560" fill="url(#mapDots)"/>
+                <use href="#saudiOutline" fill="#0b3329" opacity=".9" transform="translate(6,10)" filter="url(#mapGlow)"/>
+
+                <g clip-path="url(#saClip)" class="regions">
+                  <rect x="0" y="0" width="720" height="560" fill="#0c352b"/>
+                  <polygon class="region" data-region="tabuk" data-name="تبوك" points="110,95 160,78 215,68 232,120 214,170 196,205 168,190 140,155 120,118"/>
+                  <polygon class="region" data-region="jawf" data-name="الجوف" points="222,66 292,58 308,108 282,158 214,170 232,120"/>
+                  <polygon class="region" data-region="north" data-name="الحدود الشمالية" points="300,57 398,62 438,82 455,108 448,124 420,132 360,140 312,112"/>
+                  <polygon class="region" data-region="hail" data-name="حائل" points="240,176 282,162 308,112 360,142 420,134 408,196 362,238 300,240 256,214"/>
+                  <polygon class="region" data-region="qassim" data-name="القصيم" points="362,242 412,200 452,210 470,256 436,300 386,296"/>
+                  <polygon class="region" data-region="madinah" data-name="المدينة المنورة" points="198,208 242,178 258,218 302,244 300,292 262,330 216,316 202,270"/>
+                  <polygon class="region" data-region="makkah" data-name="مكة المكرمة" points="218,320 262,334 300,296 332,330 318,386 276,412 246,372 226,344"/>
+                  <polygon class="region" data-region="riyadh" data-name="الرياض" points="388,300 440,306 470,260 500,300 520,350 500,400 460,445 420,470 380,430 350,380 336,336"/>
+                  <polygon class="region" data-region="eastern" data-name="الشرقية" points="458,138 486,164 506,194 522,232 538,272 550,304 568,326 586,356 604,380 612,400 580,432 548,452 514,440 500,402 520,352 498,300 470,258 452,212 448,170 444,140"/>
+                  <polygon class="region" data-region="bahah" data-name="الباحة" points="228,418 252,400 274,420 268,444 240,448"/>
+                  <polygon class="region" data-region="asir" data-name="عسير" points="258,400 300,390 330,420 322,462 290,476 262,456 258,440"/>
+                  <polygon class="region" data-region="jazan" data-name="جازان" points="236,452 262,452 280,480 266,500 238,492 228,470"/>
+                  <polygon class="region" data-region="najran" data-name="نجران" points="332,430 372,420 402,452 400,492 364,498 336,474"/>
+                </g>
+
+                <use href="#saudiOutline" fill="none" stroke="#d4af37" stroke-width="1.6" opacity=".8" class="country-outline"/>
+                <use href="#saudiOutline" fill="none" stroke="#f0d98c" stroke-width=".5" opacity=".35" transform="translate(3,4)"/>
+
+                <g class="map-labels" aria-hidden="true">
+                  <text x="165" y="135">تبوك</text>
+                  <text x="262" y="112">الجوف</text>
+                  <text x="365" y="100">الحدود الشمالية</text>
+                  <text x="318" y="192">حائل</text>
+                  <text x="410" y="255">القصيم</text>
+                  <text x="246" y="265">المدينة</text>
+                  <text x="270" y="362">مكة</text>
+                  <text x="436" y="375">الرياض</text>
+                  <text x="532" y="292">الشرقية</text>
+                  <text x="306" y="440">عسير</text>
+                  <text x="366" y="466">نجران</text>
+                </g>
+
+                <g class="map-compass" transform="translate(640,500)" opacity=".65">
+                  <circle r="26" fill="none" stroke="#d4af37" stroke-width=".8" opacity=".5"/>
+                  <path d="M0 -20 L6 4 L0 0 L-6 4 Z" fill="#d4af37"/>
+                  <text y="18" text-anchor="middle" font-size="9" fill="#e9dcc3" font-family="Tajawal, Tahoma">شمال</text>
+                </g>
+              </svg>
+
+              <div class="map-tooltip" id="mapTooltip" role="status"></div>
+              <div class="map-sparkles" id="mapSparkles" aria-hidden="true"></div>
+            </div>
+
+            <div class="map-legend">
+              <span><i class="swatch swatch-empty"></i> لم تُضأ بعد</span>
+              <span><i class="swatch swatch-half"></i> في طريقها للاكتمال</span>
+              <span><i class="swatch swatch-full"></i> أضاءت بالعز</span>
+            </div>
+          </div>
+
+          <aside class="board-panel">
+            <div class="counter-card reveal">
+              <span class="counter-label">مشاركات لوحة العز</span>
+              <div class="counter-value">
+                <span id="postCount">0</span>
+                <span class="counter-total">من <span id="targetCount">100</span></span>
+              </div>
+              <div class="progress-track" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" id="progressBar">
+                <div class="progress-fill" id="boardProgress"></div>
+              </div>
+              <div class="progress-meta">
+                <span id="progressNote">كوني أول من يضيء الخريطة</span>
+                <span id="progressPercent">0٪</span>
+              </div>
+            </div>
+
+            <div class="panel-stats reveal">
+              <div class="mini-stat"><strong id="statMessages">0</strong><span>رسالة وفاء</span></div>
+              <div class="mini-stat"><strong id="statMedia">0</strong><span>بطاقة ورسمة</span></div>
+              <div class="mini-stat"><strong id="statAudio">0</strong><span>مقطع صوتي</span></div>
+            </div>
+
+            <div class="recent-card reveal">
+              <div class="recent-head">
+                <h3>أحدث المشاركات</h3>
+                <a href="#gallery" class="text-link">المعرض كامل</a>
+              </div>
+              <ul class="recent-list" id="recentList"></ul>
+            </div>
+
+            <a href="#participate" class="btn btn-gold w-full reveal">أضيفي بصمتكِ الآن</a>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ الاختبار الوطني ============ -->
+    <section class="section quiz-section" id="quiz">
+      <div class="container">
+        <header class="section-head light reveal">
+          <span class="section-eyebrow">تحدَّ معرفتك</span>
+          <h2 class="section-title">اختبري معلوماتك الوطنية</h2>
+          <p class="section-sub">أسئلة سريعة عن الوطن وحماة حدوده ومبادرة «يا مال العز». اختاري الإجابة واكتشفي النتيجة فورًا.</p>
+        </header>
+
+        <div class="quiz-shell reveal" id="quizRoot">
+          <!-- يُبنى الاختبار بواسطة JavaScript -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ شاركي ============ -->
+    <section class="section participate-section" id="participate">
+      <div class="container">
+        <header class="section-head reveal">
+          <span class="section-eyebrow">بصمتكِ تهمّنا</span>
+          <h2 class="section-title">شاركي في لوحة العز</h2>
+          <p class="section-sub">اختاري كيف تعبّرين عن امتنانكِ، ويظهر وسام الوفاء فور الإرسال وتُضاف مشاركتك إلى معرض الوفاء.</p>
+        </header>
+
+        <form class="participation-form reveal" id="participationForm" novalidate>
+          <div class="type-tabs" role="tablist" aria-label="نوع المشاركة">
+            <button type="button" class="type-tab active" data-type="message" role="tab" aria-selected="true">
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a8 8 0 0 1-8 8H7l-4 3V12a8 8 0 0 1 8-8h2a8 8 0 0 1 8 8Z"/><path d="M8 10h8M8 14h5"/></svg>
+              رسالة
+            </button>
+            <button type="button" class="type-tab" data-type="card" role="tab" aria-selected="false">
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="M3 9h18M8 14h5"/></svg>
+              بطاقة جاهزة
+            </button>
+            <button type="button" class="type-tab" data-type="drawing" role="tab" aria-selected="false">
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2.5"/><circle cx="9" cy="10" r="1.6"/><path d="m4 18 5-5 3.5 3.5L17 12l4 4.5"/></svg>
+              رسمة
+            </button>
+            <button type="button" class="type-tab" data-type="audio" role="tab" aria-selected="false">
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3"/></svg>
+              صوت
+            </button>
+          </div>
+
+          <div class="form-grid">
+            <label class="field">
+              <span class="field-label">الاسم الأول <b class="req">*</b></span>
+              <input type="text" id="participantName" maxlength="30" autocomplete="given-name" placeholder="مثال: نورة" required />
+              <small class="field-error" data-error-for="participantName"></small>
+            </label>
+
+            <label class="field">
+              <span class="field-label">الصفة <b class="req">*</b></span>
+              <select id="participantRole" required>
+                <option value="">اختاري الصفة…</option>
+                <option value="معلمة">معلمة</option>
+                <option value="إدارية">إدارية</option>
+                <option value="طالبة">طالبة</option>
+                <option value="أخرى">أخرى</option>
+              </select>
+              <small class="field-error" data-error-for="participantRole"></small>
+            </label>
+
+            <label class="field">
+              <span class="field-label">الفصل <span class="field-hint">(اختياري — يظهر للمعلمة فقط)</span></span>
+              <input type="text" id="participantClass" maxlength="20" placeholder="مثال: ٢/٣" />
+            </label>
+
+            <label class="field">
+              <span class="field-label">مسار الإلهام <b class="req">*</b></span>
+              <select id="participantTrack" required>
+                <option value="">اختاري المسار…</option>
+                <option value="front">لحماة الوطن على الجبهات</option>
+                <option value="heroes">لأبناء الأبطال والشهداء</option>
+                <option value="retirees">للمتقاعدين وعطائهم</option>
+                <option value="pledge">عهد للوطن</option>
+              </select>
+              <small class="field-error" data-error-for="participantTrack"></small>
+            </label>
+          </div>
+
+          <!-- رسالة -->
+          <div class="type-panel" data-panel="message">
+            <label class="field">
+              <span class="field-label">رسالتكِ لحماة الوطن <b class="req">*</b></span>
+              <textarea id="messageText" maxlength="600" rows="4" placeholder="اكتبي كلمة شكر أو وفاء… كل كلمة منكِ تُضيء جزءًا من الوطن."></textarea>
+              <div class="field-foot">
+                <small class="field-error" data-error-for="messageText"></small>
+                <small class="char-count"><span id="messageCount">0</span> من 600 حرفًا</small>
+              </div>
+            </label>
+          </div>
+
+          <!-- بطاقة -->
+          <div class="type-panel hidden" data-panel="card">
+            <p class="panel-note">اختاري تصميم البطاقة، ثم عدّلي النص كما تحبين.</p>
+            <div class="card-designs" id="cardDesigns" role="radiogroup" aria-label="تصميم البطاقة"></div>
+            <div class="card-studio">
+              <label class="field">
+                <span class="field-label">نص البطاقة <b class="req">*</b></span>
+                <textarea id="cardText" maxlength="140" rows="2">دام عزك يا وطن</textarea>
+                <div class="field-foot">
+                  <small class="field-error" data-error-for="cardText"></small>
+                  <small class="char-count"><span id="cardCount">0</span> من 140 حرفًا</small>
+                </div>
+              </label>
+              <div class="card-preview-box">
+                <span class="preview-label">معاينة البطاقة</span>
+                <div id="cardPreview" class="gift-card theme-flag"></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- رسمة -->
+          <div class="type-panel hidden" data-panel="drawing">
+            <input type="file" id="drawingInput" accept="image/png,image/jpeg,image/webp,image/gif" hidden />
+            <label class="drop-zone" id="drawingDrop" for="drawingInput" tabindex="0">
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 16V4m0 0 4 4m-4-4L8 8"/><path d="M4 15v3a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-3"/></svg>
+              <strong>اسحبي الرسمة هنا أو اضغطي للاختيار</strong>
+              <span>PNG أو JPG أو WEBP — بحد أقصى ٨ ميجابايت</span>
+            </label>
+            <div class="media-preview hidden" id="drawingPreview">
+              <img alt="معاينة الرسمة" id="drawingImage" />
+              <div class="media-preview-actions">
+                <span id="drawingMeta" class="media-meta"></span>
+                <button type="button" class="chip-btn danger" id="removeDrawing">إزالة</button>
+              </div>
+            </div>
+            <label class="field">
+              <span class="field-label">وصف مختصر للرسمة <span class="field-hint">(اختياري)</span></span>
+              <input type="text" id="drawingCaption" maxlength="120" placeholder="مثال: رسمة تعبّر عن فخري بحماتنا" />
+            </label>
+          </div>
+
+          <!-- صوت -->
+          <div class="type-panel hidden" data-panel="audio">
+            <div class="audio-studio" id="audioStudio">
+              <div class="audio-visual" id="audioVisual" aria-hidden="true">
+                <span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span>
+              </div>
+              <div class="audio-controls">
+                <button type="button" class="btn btn-mic" id="recordBtn">
+                  <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3"/></svg>
+                  ابدئي التسجيل
+                </button>
+                <button type="button" class="btn btn-outline hidden" id="stopRecordBtn">إيقاف التسجيل</button>
+                <span class="record-timer" id="recordTimer">00:00</span>
+              </div>
+              <p class="record-note" id="recordNote">مقطع صوتي هادئ لا يتجاوز 30 ثانية. يُطلب إذن الميكروفون عند بدء التسجيل.</p>
+              <div class="recorded-preview hidden" id="recordedPreview">
+                <audio id="audioPlayer" controls preload="metadata"></audio>
+                <button type="button" class="chip-btn danger" id="removeAudio">حذف التسجيل</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="form-footer">
+            <p class="privacy-note">
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="10" width="16" height="10" rx="2.5"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg>
+              تُعرض المشاركة باسمكِ الأول فقط، ويبقى الفصل خاصًا لا يظهر إلا للمعلمة.
+            </p>
+            <button type="submit" class="btn btn-gold btn-lg" id="submitPost">
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m21 3-9 18-2.5-7.5L2 11Z"/></svg>
+              إرسال المشاركة
+            </button>
+          </div>
+        </form>
+      </div>
+    </section>
+
+    <!-- ============ معرض الوفاء ============ -->
+    <section class="section gallery-section" id="gallery">
+      <div class="container">
+        <header class="section-head reveal">
+          <span class="section-eyebrow">من مجتمع مدرستنا</span>
+          <h2 class="section-title">معرض الوفاء</h2>
+          <p class="section-sub">رسائل ورسومات وأصوات وصلت من قلوب مجتمع المدرسة إلى حماة الوطن وأسرهم.</p>
+        </header>
+
+        <div class="gallery-toolbar reveal">
+          <div class="filter-group" id="filterGroup" role="tablist" aria-label="تصفية المشاركات">
+            <button class="filter-chip active" data-filter="all" type="button">الكل <span class="chip-count" id="countAll">0</span></button>
+            <button class="filter-chip" data-filter="message" type="button">الرسائل</button>
+            <button class="filter-chip" data-filter="card" type="button">البطاقات</button>
+            <button class="filter-chip" data-filter="drawing" type="button">الرسومات</button>
+            <button class="filter-chip" data-filter="audio" type="button">الصوت</button>
+          </div>
+          <div class="gallery-actions">
+            <label class="sort-wrap">
+              <span>الترتيب:</span>
+              <select id="gallerySort">
+                <option value="newest">الأحدث أولاً</option>
+                <option value="oldest">الأقدم أولاً</option>
+              </select>
+            </label>
+            <button class="chip-btn" id="refreshGallery" type="button">
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M20 11a8 8 0 1 0-2.3 6.3"/><path d="M20 5v6h-6"/></svg>
+              تحديث
+            </button>
+            <button class="btn btn-gold btn-sm" id="openFormBtn" type="button">انشري مشاركتكِ</button>
+          </div>
+        </div>
+
+        <p class="gallery-status" id="galleryStatus"></p>
+        <div class="gallery-grid" id="galleryGrid"></div>
+
+        <div class="gallery-empty hidden" id="galleryEmpty">
+          <div class="empty-medal" aria-hidden="true">✦</div>
+          <h3>لا توجد مشاركات في هذا التصنيف بعد</h3>
+          <p>كوني السبّاقة وأضيفي أول مشاركة من نوعها إلى لوحة العز.</p>
+          <button class="btn btn-gold" type="button" data-scroll-form>شاركي الآن</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ التذييل ============ -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <span class="brand-mark small" aria-hidden="true">
+          <svg viewBox="0 0 64 64" fill="none">
+            <circle cx="32" cy="32" r="29" stroke="currentColor" stroke-width="1.4" opacity=".55"/>
+            <path d="M20 44c5-9 9-15 12-22" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/>
+            <path d="M32 41c-8-3-12-8-13-14 7 0 12 4 13 9" fill="currentColor" opacity=".9"/>
+            <path d="M32 38c8-3 12-9 13-15-7 0-12 4-13 10" fill="currentColor" opacity=".75"/>
+            <path d="M32 32c-3-6-2-11 2-15 3 5 3 10-1 15" fill="currentColor"/>
+          </svg>
+        </span>
+        <div>
+          <strong>يا مال العز</strong>
+          <p>مبادرة مدرسية وطنية للشكر والوفاء لحماة الوطن وأسرهم والمتقاعدين وذوي الشهداء.</p>
+        </div>
+      </div>
+      <div class="footer-links">
+        <h4>روابط سريعة</h4>
+        <a href="#board">لوحة العز</a>
+        <a href="#quiz">الاختبار الوطني</a>
+        <a href="#participate">شاركي معنا</a>
+        <a href="#gallery">معرض الوفاء</a>
+      </div>
+      <div class="footer-info">
+        <h4>عن المبادرة</h4>
+        <p id="footerSchool">—</p>
+        <p>إشراف: <span id="footerTeacher">—</span></p>
+        <p>مديرة المدرسة: <span id="footerPrincipal">—</span></p>
+        <a class="footer-admin" href="admin.html">لوحة المعلمة</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container">
+        <span>© <span id="year">2026</span> مبادرة «يا مال العز» — جميع الحقوق محفوظة.</span>
+        <span class="footer-motto">دام عزك يا وطن <b>✦</b></span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ============ نافذة النجاح ============ -->
+  <div class="modal" id="successModal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="successTitle">
+    <div class="modal-backdrop" data-close></div>
+    <div class="modal-card success-card">
+      <button class="modal-close" data-close aria-label="إغلاق">✕</button>
+      <div class="medal-stage">
+        <div class="medal-glow" aria-hidden="true"></div>
+        <svg class="medal" viewBox="0 0 240 240" fill="none" aria-hidden="true">
+          <defs>
+            <linearGradient id="medalGold" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0" stop-color="#f9ecc0"/><stop offset=".5" stop-color="#d4af37"/><stop offset="1" stop-color="#a17c1c"/>
+            </linearGradient>
+            <linearGradient id="medalGreen" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0" stop-color="#14503f"/><stop offset="1" stop-color="#0a2f24"/>
+            </linearGradient>
+          </defs>
+          <path d="M84 20h72l-18 46H102Z" fill="url(#medalGreen)" stroke="url(#medalGold)" stroke-width="2"/>
+          <circle cx="120" cy="140" r="78" fill="url(#medalGreen)" stroke="url(#medalGold)" stroke-width="4"/>
+          <circle cx="120" cy="140" r="66" fill="none" stroke="url(#medalGold)" stroke-width="1" stroke-dasharray="2 5" opacity=".8"/>
+          <path d="M120 176V112" stroke="url(#medalGold)" stroke-width="3.5" stroke-linecap="round"/>
+          <path d="M120 130c-13-3-20-11-22-23 11 0 20 6 22 15" fill="url(#medalGold)"/>
+          <path d="M120 130c13-3 20-11 22-23-11 0-20 6-22 15" fill="url(#medalGold)" opacity=".8"/>
+          <path d="M120 118c-8-5-12-13-10-21 8 3 12 9 12 17" fill="url(#medalGold)" opacity=".8"/>
+          <path d="M120 118c8-5 12-13 10-21-8 3-12 9-12 17" fill="url(#medalGold)" opacity=".65"/>
+          <path d="M96 190l10-18M144 190l-10-18" stroke="url(#medalGold)" stroke-width="3" stroke-linecap="round"/>
+          <path d="M120 96l3 7 7 1-5 5 1 7-6-3-6 3 1-7-5-5 7-1z" fill="#f9ecc0"/>
+        </svg>
+      </div>
+      <p class="eyebrow">تم توثيق مشاركتك</p>
+      <h3 id="successTitle">وسام الوفاء</h3>
+      <p class="success-text" id="successText">شكرًا لكِ، وصلت رسالتك وأضاءت جزءًا من خريطة المملكة.</p>
+      <div class="success-meta">
+        <span>مشاركتك رقم <b id="successNumber">—</b></span>
+        <span>من أصل <b id="successTarget">—</b></span>
+      </div>
+      <div class="modal-actions">
+        <button class="btn btn-gold" type="button" id="successGallery">مشاهدة في المعرض</button>
+        <button class="btn btn-ghost" type="button" id="successAgain">مشاركة أخرى</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ============ نافذة تكبير الخريطة ============ -->
+  <div class="modal map-modal" id="mapModal" aria-hidden="true" role="dialog" aria-modal="true" aria-label="خريطة المملكة بالحجم الكامل">
+    <div class="modal-backdrop" data-close></div>
+    <div class="modal-card map-modal-card">
+      <button class="modal-close" data-close aria-label="إغلاق">✕</button>
+      <header class="map-modal-head">
+        <div>
+          <p class="eyebrow">لوحة العز</p>
+          <h3>خريطة المملكة العربية السعودية</h3>
+        </div>
+        <div class="map-modal-count"><strong id="modalCount">0</strong><span>مشاركة</span></div>
+      </header>
+      <div class="map-modal-body" id="mapModalBody"></div>
+      <footer class="map-modal-foot">
+        <p>كل مشاركة تُضيء منطقة جديدة… شاركي لتكتمل الخريطة.</p>
+        <button class="btn btn-gold btn-sm" type="button" id="modalDownload">تحميل الصورة</button>
+      </footer>
+    </div>
+  </div>
+
+  <!-- ============ عارض الصور ============ -->
+  <div class="modal lightbox" id="lightbox" aria-hidden="true" role="dialog" aria-modal="true" aria-label="عرض الصورة">
+    <div class="modal-backdrop" data-close></div>
+    <figure class="lightbox-card">
+      <button class="modal-close" data-close aria-label="إغلاق">✕</button>
+      <img id="lightboxImg" alt="مشاركة من معرض الوفاء" />
+      <figcaption id="lightboxCap"></figcaption>
+    </figure>
+  </div>
+
+  <div class="toast-stack" id="toastStack" aria-live="polite" aria-atomic="false"></div>
+
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/db.js"></script>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>
+
+
